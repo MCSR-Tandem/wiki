@@ -15,6 +15,12 @@ Windows, macOS, and Linux[^1] are all supported.
 
 [^1]: YMMV on Raspberry Pi.
 
+## When is MCSR Tandem leaving closed beta?
+The open beta is expected to start at the end of the year, with a rank reset and the removal of the whitelist system.
+
+## When is MCSR Tandem coming to Modrinth?
+The mod submission is under review for the time being.
+
 ## I'm getting an "Incompatible mods found" error!
 ### If the error mentions any of *these* mods, try **disabling** or **uninstalling** them:
 - MCSR Ranked
