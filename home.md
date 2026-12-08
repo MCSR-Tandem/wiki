@@ -1,5 +1,6 @@
 # MCSR Tandem
-
+## Installation
+- [FAQ](/Install/FAQ)
 ## Gameplay
 
 - [Ranks](/Gameplay/Ranks)
