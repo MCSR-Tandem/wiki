@@ -36,7 +36,8 @@ The mod submission is under review for the time being.
 - AntiResourceReload (1.2.1+)
 - SpeedRunIGT (15.1+)
 
-### If it mentions "Java HotSpot (TM)" or "java 8", update your Java to 17+ using one of the following guides:
+### If it mentions "Java HotSpot (TM)" or "java 8", update your instance's Java to 17+.
+Use the respective guide for your launcher:
 - [Prism Launcher](https://youtu.be/aaxASwZUPkQ?t=29)
 - [MultiMC](https://youtu.be/WGFEMkWilK0)
 - [Modrinth](https://youtu.be/XeVKnvYEVSg)
