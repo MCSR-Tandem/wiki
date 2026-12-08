@@ -56,7 +56,7 @@ Windows might be blocking a required library. In Windows Security, go to App & b
 ## My mod is stuck on "Connecting..."
 If you're able to access the MCSR Tandem website on the same device/network, then it's most likely that your ISP is blocking the in-game TCP connection. You either have to use a VPN or contact them to unblock it.
 
-If you're also unable to access the website, try changing your computer's DNS resolvers to Cloudflare (1.1.1.1) or Google (8.8.8.8) using the guides below.
+If you're also unable to access the website, try changing your computer's DNS resolvers to Cloudflare (1.1.1.1) using the guides below.
 - [Windows](https://developers.cloudflare.com/1.1.1.1/setup/windows/)
 - [macOS](https://developers.cloudflare.com/1.1.1.1/setup/macos/)
 - [Linux](https://developers.cloudflare.com/1.1.1.1/setup/linux/)
