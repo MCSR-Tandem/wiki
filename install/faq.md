@@ -22,7 +22,7 @@ The open beta is expected to start at the end of the year, with a rank reset and
 The mod submission is under review for the time being.
 
 ## I'm getting an "Incompatible mods found" error!
-### If the error mentions any of *these* mods, try **disabling** or **uninstalling** them:
+### If the error mentions any of these mods, try disabling or uninstalling them:
 - MCSR Ranked
 - Glacier
 - MCSR Fairplay
@@ -30,13 +30,13 @@ The mod submission is under review for the time being.
 - Lazy Stronghold
 - Chunkumulator
 
-### If it mentions *these* mods, make sure they're **up to date**:
+### If it mentions these mods, make sure they're up to date:
 - Atum (2.6+ required)
 - StandardSettings (2.3+)
 - AntiResourceReload (1.2.1+)
 - SpeedRunIGT (15.1+)
 
-### If it mentions "Java HotSpot (TM)" or "java 8", **update your Java** to 17+ using one of the following guides
+### If it mentions "Java HotSpot (TM)" or "java 8", update your Java to 17+ using one of the following guides:
 - [Prism Launcher](https://youtu.be/aaxASwZUPkQ?t=29)
 - [MultiMC](https://youtu.be/WGFEMkWilK0)
 - [Modrinth](https://youtu.be/XeVKnvYEVSg)
@@ -44,7 +44,9 @@ The mod submission is under review for the time being.
 
 ### If it says to "Replace mod 'Fabric Loader' with a version {X} or later", update Fabric like so in Prism/MultiMC:
 ![Tutorial on updating Fabric for Prism](img/guide_fabricloader.png)
-### If you're seeing a lot of red X's and big blocks of text, your antivirus might've blocked MCSR Tandem from downloading. **Check your browser's download history** to see if you can allow/keep it, or **try a different web browser**.
+### If you're seeing a lot of red X's and big blocks of text, your antivirus might've blocked MCSR Tandem from downloading. 
+
+Check your browser's download history to see if you can allow/keep it, or try a different web browser.
 !["ModResolutionException: Mod discovery failed!"](./img/error_discoveryfailed.png)
 
 ## What does "WebRTC isn't available on this platform" mean?
