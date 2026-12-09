@@ -16,10 +16,10 @@ Customs can pick the seed type and the Bastion type.
   - The Iron Golem always drops exactly 4 Iron
 - No abandoned villages
 - No other Village within 8 chunks of spawn, and usually no Desert Temple or Ruined Portal
-- River within 96 blocks of spawn
+- River within 6 chunks of spawn
 - Taiga Blacksmiths always have at least 10 Obsidian
 - A tree nearby, or a Desert Village with a crafting table house
-- 3 lava pools within 80 blocks of the Village, at least 3 of them not buried[^1]
+- 3 lava pools within 5 chunks of the Village, at least 3 of them not buried[^1]
 
 | Plains | Desert | Savanna | Snowy | Taiga |
 |---|---|---|---|---|
@@ -32,8 +32,8 @@ Customs can pick the seed type and the Bastion type.
 - At least 4 food points in the chests
   - Each Suspicious Stew or Carrot is 1 point, and every 3 Wheat, 3 Rotten Flesh or 5 Potatoes is 1 point
 - Suspicious Stew cannot give Poison
-- Spawn is on an island, with only Ocean or Forest biomes for 128 blocks around
-- Forest or Birch Forest near spawn, and at least 2 trees within 64 blocks
+- Spawn is on an island, with only Ocean or Forest biomes for 8 chunks around
+- Forest or Birch Forest near spawn, and at least 2 trees within 4 chunks
 - No other Shipwreck or Buried Treasure within 8 chunks of spawn
 - 3 Magma Ravines in deep ocean within 9 chunks, not all in the same direction from the Shipwreck
 
@@ -44,9 +44,10 @@ Customs can pick the seed type and the Bastion type.
 - No other Temple within 8 chunks of spawn, and usually no Village or Ruined Portal
 - No Pillager Outpost within 4 chunks of the Temple
 - The top of the Temple is open to the sky and visible from spawn
-- Acacia or Dark Oak trees within 96 blocks, and at least one tree within 96 blocks
-- River within 96 blocks
-- 3 lava pools within 64 blocks of the Temple, at least 3 of them not buried[^1]
+- Savanna or Dark Forest biome within 6 chunks
+- A tree within 6 chunks
+- River within 6 chunks
+- 3 lava pools within 4 chunks of the Temple, at least 3 of them not buried[^1]
 
 ### Ruined Portal
 - Land surface portal within 2 chunks of spawn, in a Forest, Birch Forest or Plains
@@ -55,8 +56,8 @@ Customs can pick the seed type and the Bastion type.
 - At least 1 Enchanted Golden Apple or a guaranteed golden tool in the chest
 - Flint and Steel, a Fire Charge, or Flint you can craft into Flint and Steel
   - A Fire Aspect sword is guaranteed when a Fire Charge is the only light and there is no food in the chest
-- Food in the chest (a Golden Carrot or Golden Apple), or at least 2 of the same animal (Pigs, Cows, Chickens or Sheep) within 48 blocks of the portal that aren't hidden behind trees
-- A tree within 80 blocks
+- Food in the chest (a Golden Carrot or Golden Apple), or at least 2 of the same animal (Pigs, Cows, Chickens or Sheep) within 3 chunks of the portal that aren't hidden behind trees
+- A tree within 5 chunks
 - Usually no Village or Desert Temple within 8 chunks of spawn
 - 10% of Ruined Portal seeds come with a Looting sword
 
@@ -73,8 +74,8 @@ Customs can pick the seed type and the Bastion type.
 - Spawns within 5 chunks
 - At least 7 Iron (or 4 Iron + 3 Diamonds)
 - No other structure within 8 chunks of spawn
-- Spawn is on an island, with only Ocean or Forest biomes for 128 blocks around
-- Forest or Birch Forest near spawn, and at least 2 trees within 64 blocks
+- Spawn is on an island, with only Ocean or Forest biomes for 8 chunks around
+- Forest or Birch Forest near spawn, and at least 2 trees within 4 chunks
 - 3 Magma Ravines in deep ocean within 9 chunks, not all in the same direction from the Buried Treasure
 
 ## Nether requirements

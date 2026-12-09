@@ -27,7 +27,7 @@ All item drop rates from mobs and blocks are standardized.
 - Mobs do not naturally spawn in Bastion Remnants, the ones that generate with the Bastion are still there
 - Zombified Piglins do not pathfind into Bastion Remnants unless they are angry
 - Magma Cube splitting amount is standardized
-- Ghasts do not spawn within 80 blocks (5 chunks) of any player
+- Ghasts do not spawn within 5 chunks of any player
 - Natural mob spawns are standardized by chunk
 - Fortress mob spawns are standardized
   - Mobs that fail to spawn or despawn before seeing a player are owed back to you
