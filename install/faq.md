@@ -1,4 +1,11 @@
 # Frequently Asked Questions / Troubleshooting
+Most of the information on this page is specific to getting started with MCSR Tandem. For general speedrunning resources, please see:
+- [MCSR Ranked Wiki](https://wiki.mcsrranked.com) 
+- [Minecraft Java Speedrunning](https://www.minecraftspeedrunning.com/home)
+- [Frontcage](https://frontcage.com)
+- [Couriway's Metafy Guide](https://metafy.gg/guides/view/ultimate-minecraft-speedrun-guide-cIzfjeTmwOm)[^1]
+
+[^1]: Login no longer required!
 
 ## Where can I find information about MCSR Tandem?
 - Website: https://mcsrtandem.com
@@ -8,12 +15,12 @@
 Fill out the form in [#mod-playtest-info](https://discord.com/channels/1567936318644953279/1573171228183765003) in the Discord! If you do it correctly, you'll gain access to tester channels as soon as a slot opens up.
 
 ## How do I setup the mod?
-Once you have access, read [#tester-info-IMPORTANT](https://discord.com/channels/1567936318644953279/1572084297152864296). It will guide you through whitelisting your Minecraft account, as well as provide a link to the mod download.
+Once you have access, read [#tester-info-IMPORTANT](https://discord.com/channels/1567936318644953279/1572084297152864296). It will guide you through whitelisting your Minecraft account, as well as provide a link to the mod download. 
 
 ## Which operating systems can I use?
-Windows, macOS, and Linux[^1] are all supported.
+Windows, macOS, and Linux[^2] are all supported.
 
-[^1]: YMMV on Raspberry Pi.
+[^2]: YMMV on Raspberry Pi.
 
 ## When is MCSR Tandem leaving closed beta?
 The open beta is expected to start at the end of the year, with a rank reset and the removal of the whitelist system.
