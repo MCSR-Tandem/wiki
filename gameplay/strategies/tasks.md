@@ -4,8 +4,8 @@ The Lead always gives at least 1 Iron to the Wing and the Wing should end up wit
 
 <table>
   <tr>
-    <th width="50%">Lead <img src="./img/lead.png" alt="Lead icon"></th>
-    <th width="50%">Wing <img src="./img/wing.png" alt="Wing icon"></th>
+    <th width="50%">Lead <img src="../img/lead.png" alt="Lead icon"></th>
+    <th width="50%">Wing <img src="../img/wing.png" alt="Wing icon"></th>
   </tr>
   <tr>
     <td valign="top">
