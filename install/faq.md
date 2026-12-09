@@ -48,7 +48,7 @@ Use the respective guide for your launcher:
 ### If you're seeing a lot of red X's and big blocks of text, your antivirus might've blocked MCSR Tandem from downloading. 
 
 Check your browser's download history to see if you can allow/keep it, or try a different web browser.
-!["ModResolutionException: Mod discovery failed!"](./img/error_discoveryfailed.png)
+!["ModResolutionException: Mod discovery failed!"](img/error_discoveryfailed.png)
 
 ## What does "WebRTC isn't available on this platform" mean?
 Windows might be blocking a required library. In Windows Security, go to App & browser control and ensure that *Smart App Control* is turned off.
