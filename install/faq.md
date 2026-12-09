@@ -87,6 +87,8 @@ Make sure the player measuring the eye has API enabled in their Ninjabrain Bot s
 
 If it still doesn't work, make sure the other player has either "Show on HUD" (in-game overlay) or "Pop-out window" (separate window) enabled under the NinjaSync tab in their MCSR Tandem settings.
 
+![](img/guide_ninjasync.png)
+
 ## I have API enabled, but now there's a massive Ninjabrain Bot overlay on my screen!
 This is most likely caused by Toolscreen. You can turn it off in Basic -> General by disabling "Ninjabrain Bot Overlay (API)," or in Advanced -> Overlays -> Ninjabrain Bot by unchecking "Enable overlay." Neither of these settings will affect the typical image overlay.
 
