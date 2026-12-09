@@ -1,5 +1,6 @@
 # MCSR Tandem
 ## Installation
+- [Setup](/Install/Setup)
 - [FAQ](/Install/FAQ)
 ## Gameplay
 
