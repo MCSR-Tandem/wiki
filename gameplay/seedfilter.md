@@ -66,9 +66,9 @@ Customs can pick the seed type and the Bastion type.
 | 75% | 20% | 5% |
 
 >| # Details about Ruined Portal types
->| Obsidian: the portal can be finished with its own Obsidian, or with Obsidian from the chest. \
->| Lava pool: the portal can't be finished with Obsidian (Crying Obsidian in the frame or not enough Obsidian), so you build it from the lava that comes with the portal. \
->| Hybrid: the portal can be finished with Obsidian, and it also comes with usable lava.
+>| Obsidian: completable with Obsidian from the chest. \
+>| Lava pool: the frame isn't completable with Obsidian, but it comes with a lava pool and enough Iron to make a Bucket. \
+>| Hybrid: the frame is completable and you get enough Obsidian, but it also comes with a lava pool.
 
 ### Buried Treasure
 - Spawns within 5 chunks
