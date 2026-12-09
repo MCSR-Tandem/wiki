@@ -1,63 +1,68 @@
 # Standardization
 Between the 2 players on the same team all RNG is exactly the same. This page is about standardizations between teams.
 
-## Piglin Barters
-- Barter chances for Obsidian are increased by ~35%
-- At least 6 Obsidian is guaranteed every 72 barters (8 Gold Blocks)
-- Exactly 3 Ender Pearl trades are guaranteed every 72 barters (8 Gold Blocks)
-- All teams in the match have the same trades in the same order
+## Piglin barters
+- At least 6 Obsidian barters are guaranteed every 72 barters (8 Gold Blocks)
+- Other Obsidian barters are only kept about half the time, so Obsidian still comes up more often than in vanilla
+- Exactly 3 Ender Pearl barters (4-8 Pearls each) are guaranteed every 72 barters (8 Gold Blocks)
+- All teams in the match get the same barters in the same order
 
 ## Item drops
 All item drop rates from mobs and blocks are standardized.
 
-## Item Usage
-- All status effects from food are standardized
-  - Also, Suspicious Stew can never give Poison
-- Endermite spawn rates from Ender Pearl throws are standardized per dimension
-- Eye of Ender throw break rates are standardized
+## Item usage
+- Status effects from food are standardized
+- Suspicious Stew can never give Poison
+- Endermite spawns from Ender Pearl throws are standardized per dimension
+- Eye of Ender breaks are standardized
   - Also, the 2nd eye throw will never break
-- Projectile RNG is standardized per projectile
+- Projectile RNG is standardized per role, per projectile and per dimension
 
-## Mob Behavior
+## Mob behavior
 - Villager trade offers are standardized
 - Drowned never spawn with a Trident
+  - Trident drops from Drowned are standardized
 - Elder Guardians never afflict the player with Mining Fatigue
-- Monsters and Bats do not spawn in Desert Temples
-- Monsters do not spawn in Bastion Remnants except built-in entities
-- Zombified Piglins avoid pathfinding into Bastion Remnants
+- Monsters and Bats do not spawn in Desert or Jungle Temples
+- Mobs do not naturally spawn in Bastion Remnants, the ones that generate with the Bastion are still there
+- Zombified Piglins do not pathfind into Bastion Remnants unless they are angry
 - Magma Cube splitting amount is standardized
-- Ghasts do not spawn within 5 chunks of the player
-- Mob spawns are standardized by position
+- Ghasts do not spawn within 80 blocks (5 chunks) of any player
+- Natural mob spawns are standardized by chunk
+- Fortress mob spawns are standardized
+  - Mobs that fail to spawn or despawn before seeing a player are owed back to you
 
-## Mob Spawners
-- Magma Cube spawning positions and sizes are standardized 
+## Mob spawners
+- Magma Cube spawning positions and sizes are standardized per Spawner
 - Blaze spawning timings are standardized
 - Blaze spawning positions in Spawners are standardized
-::: details Details about Spawner standardization logic
-The mod tries to attempt up to 4 spots in the Spawner. These 4 spots are the same for both runners no matter which Spawner. If any fire, block, entity or yourself is blocking the spot, you will NOT get that blaze. The time for these 4 spots to be chosen is the same, and thus this is why the blaze x,y,z are exactly the same as well. The 4 spots the mod tries to spawn are vanilla style, so it will have a large chance closer to the center of Spawner.
-:::
+
+>| # Details about Blaze Spawner standardization
+>| Every spawn cycle the Spawner tries up to 4 spots. Your team's 1st spot is the same as every other team's 1st spot, no matter which Spawner it is at, and the time between cycles is the same too, so the Blazes come out at exactly the same x, y, z.
+>| The spots are relative to how the Fortress is facing, so the same spot means the same place on the bridge in every Fortress.
+>| If a block, water, lava, a mob or yourself is in the way, you will NOT get that Blaze. The spots are picked vanilla style, so they are more likely to be close to the Spawner.
+
 - Zombie Spawners are replaced with either a Skeleton Spawner or a Spider Spawner
 
-## Player & Portal Behaviors
-- Player spawn coordinates are standardized
-- Initial Nether entry location is standardized by spawn coordinates. The Y level behaviour is standardized to 64.
-::: details
-Every portal is treated like you are building on Y64 in the overworld, however this does not guarantee Y64 in the Nether. If the Nether is buried from Y64-Y31, then your portal will be Y30. Regardless, the portal is standardized for X,Y,Z.
-:::
-- First blind portal* will always spawn on the surface if built at Nether Y level 48 or above, so you rarely get caved.
-- The amount of already filled in End Portal Frames per End Portal is the same between all Strongholds.
+## Player & portal behaviors
+- Player spawn coordinates are standardized, everyone spawns on the same block
+- Initial Nether entry location is standardized by spawn coordinates
 
-*First portal from Nether for travel to Stronghold.
+>| # Details about Nether entry
+>| Your first portal is treated like you built it at spawn X/Z on Y64 in the overworld, however this does not guarantee Y64 in the Nether. The portal goes to the closest open space to that spot like vanilla, so if the Nether is solid around Y64 it can end up much higher or lower. Regardless, the portal is standardized for X, Y, Z.
+
+- Portals out of the Nether will spawn on the surface if built at Nether Y48 or above, until your team has blinded, so you rarely get caved
+  - If the surface there is water, the portal goes to Y70 instead
+- Every End Portal in the seed has the same frames filled in
 
 ## Stronghold
-All the Strongholds in the seed generate with the same rooms and the same layout (the vanilla Stronghold closest to (0,0) is used as the reference.
-Caves, Dungeons and Mineshafts are standardized in a 9 chunks radius around the starter Staircase. Oceans are not standardized.
+All the Strongholds in the seed generate with the same rooms and the same layout (the vanilla Stronghold closest to (0,0) is used as the reference).
+Caves, Ravines, Dungeons, Lakes and Mineshafts are copied in a 9 chunk radius around the starter Staircase. Terrain and Oceans are not standardized.
 
 ## Vanilla bug fixes
-- The End Portal cannot be corrupted
-- The Dragon will never be desynced
-- No lag when doing oneshot
-- The End Fountain always generates
+- End Portal frames and Silverfish Spawners cannot be overwritten by lakes or other structures
+- The Dragon never shows up offset from where it really is, and never strafes towards a player who already respawned[^1]
+- One-shot lag fix
+- The End Fountain always generates, even over the void
 
-
-
+[^1]: This doesn't include the 1 tick movement desync, that still exists.

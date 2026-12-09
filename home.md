@@ -4,7 +4,7 @@
 ## Gameplay
 
 - [Ranks](/gameplay/ranks)
-- [Seedfilter](/gampeplay/seedfilter)
+- [Seedfilter](/gameplay/seedfilter)
 - [Standardization](/gameplay/standardization)
 - [Strategies](/gameplay/strategies)
 
