@@ -1,4 +1,4 @@
-# Duos pieray
+# Duos piedar
 
 {{Video
 |width=560px
