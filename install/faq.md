@@ -26,10 +26,10 @@ See [the setup guide](/Install/Setup).
 The open beta is expected to start at the end of the year, with a rank reset and the removal of the whitelist system.
 
 ## When is MCSR Tandem coming to Modrinth?
-The mod submission is under review for the time being.
+[It already is!](https://modrinth.com/mod/mcsr-tandem) You will still have to whitelist through our Discord for the time being.
 
 ## I filled out the form, how do I check my position in the waitlist/queue?
-As long as we have open slots, the whitelist is near instant (~1 minute to process). Please double-check that you filled out the form properly and that ALL of the following is true:
+As long as the playtest has open slots, the whitelist is near instant (~1 minute to process). Please double-check that you filled out the form properly and that ALL of the following is true:
 1. You are in the Discord server as of submitting.
 2. You typed your unique @username, **not** your display name/nickname.
 3. You answered the math problem correctly. (A calculator is allowed)
@@ -37,7 +37,7 @@ As long as we have open slots, the whitelist is near instant (~1 minute to proce
 You are free to resubmit the form and try again if not.
 
 ## I used to be whitelisted, but now I'm not. Can I get back in?
-Yes! We have a 5-day inactivity prune to make room for new testers, but you are not banned. Please simply repeat the whitelist process to regain access.
+Yes! There is a 5-day inactivity prune to make room for new testers, but you are not banned. Please simply repeat the whitelist process to regain access.
 
 ## I'm getting an "Incompatible mods found" error!
 ### If the error mentions any of these mods, try disabling or uninstalling them:
