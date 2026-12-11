@@ -1,7 +1,6 @@
 # Setup
 > [!IMPORTANT]
-> MCSR Tandem is currently in closed beta, so the only way[^1] to get access is from the official [Discord](https://mcsrtandem.com/discord). *Do not trust download links from other websites or servers.*
-[^1]: As of Dec 9, 2026.
+> MCSR Tandem is currently in closed beta, so the only way to get whitelisted is the official [Discord](https://mcsrtandem.com/discord). However, you can also update the mod using [Modrinth](https://modrinth.com/mod/mcsr-tandem). *Do not trust download links from other websites or servers.*
 
 ## Getting Whitelisted
 1. Join the [Discord server](https://mcsrtandem.com/discord).[^2]
