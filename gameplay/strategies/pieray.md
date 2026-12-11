@@ -1,7 +1,7 @@
 # Duos pieray
 
 {{Video
-|width=100%
+|width=560px
 |muted=false
 |controls=true
 |autoplay=false
