@@ -12,6 +12,6 @@
 ## Links
 
 - [Play](https://mcsrtandem.com/play)
-- [Discord](https://discord.gg/sHY3G68rvj)
+- [Discord](https://discord.gg/mcsrtandem)
 - [Website](https://mcsrtandem.com)
 - [API](https://api.mcsrtandem.com)
