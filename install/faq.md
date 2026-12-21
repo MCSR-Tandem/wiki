@@ -37,7 +37,10 @@ As long as the playtest has open slots, the whitelist is near instant (~1 minute
 You are free to resubmit the form and try again if not.
 
 ## I used to be whitelisted, but now I'm not. Can I get back in?
-Yes! There is a 5-day inactivity prune to make room for new testers, but you are not banned. Please simply repeat the whitelist process to regain access.
+Yes! There used to be a 5-day inactivity prune to make room for new testers, but you are not banned. Please simply repeat the whitelist process to regain access.
+
+## Will there ever be voice chat?
+No, there are no plans of any kind to add in-game voice chat. However, there is a configurable Quick Chat wheel that can be accessed by holding B (default key) in-game, and the Tandem Discord server has an LFG channel and private VCs.
 
 ## I'm getting an "Incompatible mods found" error!
 ### If the error mentions any of these mods, try disabling or uninstalling them:
@@ -62,15 +65,17 @@ Use the respective guide for your launcher:
 - [MCSR Launcher](https://gist.github.com/maskersss/ee30ca16d33e7b8bb51e246ff62c83d6)
 
 ### If it says to "Replace mod 'Fabric Loader' with a version {X} or later", update Fabric like so in Prism/MultiMC:
+
 ![Tutorial on updating Fabric for Prism](img/guide_fabricloader.png)
 
 ### If you're seeing "Mod discovery failed", your antivirus might've blocked MCSR Tandem from downloading. 
 
 Check your browser's download history to see if you can allow/keep it, or try a different web browser.
+
 !["ModResolutionException: Mod discovery failed!"](img/error_discoveryfailed.png)
 
 ## My mod is stuck on "Connecting..."
-If you're able to access the MCSR Tandem website on the same device/network, then it's most likely that your ISP is blocking the in-game TCP connection. You either have to use a VPN or contact them to unblock it.
+If you're able to access the MCSR Tandem website on the same device/network, then it's most likely that your internet service provider is blocking the in-game connection. You either have to use a VPN or contact them to unblock it.
 
 If you're also unable to access the website, try changing your computer's DNS resolvers to Cloudflare (1.1.1.1) using the guides below.
 - [Windows](https://developers.cloudflare.com/1.1.1.1/setup/windows/)
@@ -91,6 +96,11 @@ If it still doesn't work, make sure the other player has either "Show on HUD" (i
 
 ## I have API enabled, but now there's a massive Ninjabrain Bot overlay on my screen!
 This is most likely caused by Toolscreen. You can turn it off in Basic -> General by disabling "Ninjabrain Bot Overlay (API)," or in Advanced -> Overlays -> Ninjabrain Bot by unchecking "Enable overlay." Neither of these settings will affect the typical image overlay.
+
+## I have API enabled, but NinjaSync still doesn't work?
+First, make sure that *the player doing the measuring* has it enabled. You can avoid worrying about this if both players enable it and leave Ninjabrain Bot open.
+
+If it still doesn't work, another program may be using the same port as Ninjabrain Bot's API. If restarting both your NBB and your MCSR Tandem instance doesn't help, the second easiest way to resolve it is to restart your PC.
 
 ## Reporting Bugs and Giving Feedback
 Bugs will be expected during the beta phase, but **don't** ignore them! To report a bug, create a thread in [#mod-bug-reports](https://discord.com/channels/1567936318644953279/1572462717313482874) providing your logs, an explanation of the bug, and (if possible) a screen recording or screenshot. 
