@@ -98,9 +98,9 @@ If it still doesn't work, make sure the other player has either "Show on HUD" (i
 This is most likely caused by Toolscreen. You can turn it off in Basic -> General by disabling "Ninjabrain Bot Overlay (API)," or in Advanced -> Overlays -> Ninjabrain Bot by unchecking "Enable overlay." Neither of these settings will affect the typical image overlay.
 
 ## I have API enabled, but NinjaSync still doesn't work?
-First, make sure that the player doing the measuring is the one with it enabled. You can avoid worrying about this by both enabling the API and leaving Ninjabrain Bot open.
+First, make sure that *the player doing the measuring* has it enabled. You can avoid worrying about this if both players enable it and leave Ninjabrain Bot open.
 
-If it still doesn't work, another program may be using the same port as Ninjabrain Bot's API. If restarting both NBB and your MCSR Tandem instance doesn't help, the second easiest way to resolve it is to restart your PC.
+If it still doesn't work, another program may be using the same port as Ninjabrain Bot's API. If restarting both your NBB and your MCSR Tandem instance doesn't help, the second easiest way to resolve it is to restart your PC.
 
 ## Reporting Bugs and Giving Feedback
 Bugs will be expected during the beta phase, but **don't** ignore them! To report a bug, create a thread in [#mod-bug-reports](https://discord.com/channels/1567936318644953279/1572462717313482874) providing your logs, an explanation of the bug, and (if possible) a screen recording or screenshot. 
