@@ -62,11 +62,13 @@ Use the respective guide for your launcher:
 - [MCSR Launcher](https://gist.github.com/maskersss/ee30ca16d33e7b8bb51e246ff62c83d6)
 
 ### If it says to "Replace mod 'Fabric Loader' with a version {X} or later", update Fabric like so in Prism/MultiMC:
+
 ![Tutorial on updating Fabric for Prism](img/guide_fabricloader.png)
 
 ### If you're seeing "Mod discovery failed", your antivirus might've blocked MCSR Tandem from downloading. 
 
 Check your browser's download history to see if you can allow/keep it, or try a different web browser.
+
 !["ModResolutionException: Mod discovery failed!"](img/error_discoveryfailed.png)
 
 ## My mod is stuck on "Connecting..."
