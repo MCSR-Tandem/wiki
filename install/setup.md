@@ -62,7 +62,7 @@ You can then drag-and-drop the downloaded .mrpack file into Prism and click OK t
 
 [^4]: For MCSR Launcher, you may have to change the instance to a Fabric one, or disable the Ranked mod instead of uninstalling.
 
-[^5]: [mc.sr](https://mc.sr) is a trusted website run by SRC moderators and well-known members of the speedrunning community. The [mods/](https://mc.sr/mods/) page lets you download MCSR Tandem and other speedrunning mods straight from their original sources (such as Modrinth) in one place. It is not always the most up-to-date, but Tandem in specific will automatically update to its latest version.
+[^5]: [mc.sr](https://mc.sr) is a trusted website run by SRC moderators and well-known members of the speedrunning community. The [mods/](https://mc.sr/mods/) page lets you download MCSR Tandem and other speedrunning mods straight from their original sources (such as Modrinth) in one place.
 
 ## Navigating the Menus
 The first time you launch the mod, you should see your normal Minecraft menu with a new button to the *right* of Singleplayer. Once you click it, you'll be prompted to read and accept the privacy policy. Now, any time you boot Tandem, you'll see this screen:
